@@ -6,6 +6,7 @@
 - https://github.com/confluentinc/demos : Stream processing demo showing how Kafka can be used to create a real-time dashboard at scale.
 - http://geospark.datasyslab.org/ : A cluster computing framework for processing large-scale spatial data
 - http://blaze.pydata.org/ : The Blaze ecosystem is a set of libraries that help users store, describe, query and process data.  (multicore pandas)
+- https://github.com/cloudera/Impala
 
 
 # research
