@@ -10,7 +10,7 @@
 - http://greenplum.org/ : The World's First Open Source Massively Parallel Data Warehouse - Originally based on PostgreSQL, Greenplum Database has added a significant number of data warehouse innovations.
 - https://flink.apache.org/ : Apache Flink is an open source platform for distributed stream and batch data processing.
 - http://siren.solutions/kibi/download/ - https://github.com/sirensolutions/kibi - Highly configurable platform for fast, beautiful data intelligence - trajectories
-
+- https://beam.incubator.apache.org/ - The Beam Pipeline Runners translate the data processing pipeline you define with your Beam program into the API compatible with the distributed processing back-end of your choice. 
 
 # research
 - https://github.com/ResearchStack - health survey by google
