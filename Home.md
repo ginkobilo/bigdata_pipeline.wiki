@@ -7,6 +7,7 @@
 - http://geospark.datasyslab.org/ : A cluster computing framework for processing large-scale spatial data
 - http://blaze.pydata.org/ : The Blaze ecosystem is a set of libraries that help users store, describe, query and process data.  (multicore pandas)
 - https://github.com/cloudera/Impala
+-http://greenplum.org/ : The World's First Open Source Massively Parallel Data Warehouse - Originally based on PostgreSQL, Greenplum Database has added a significant number of data warehouse innovations.
 
 
 # research
