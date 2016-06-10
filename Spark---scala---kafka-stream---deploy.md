@@ -1,0 +1,19 @@
+- mkdir SimpleSparkProject
+- Create a .sbt file in SimpleSparkProject/simple.sbt
+- Create a file SimpleSparkProject/src/main/scala/SimpleApp.scala
+- Then go to SimpleSparkProject directory.
+- sbt package
+-  sbt run OR
+- scp /Users/bentano/Static/tool_bidata_opt/workspace/SimpleSparkProject/target/scala-2.10/simple-project_2.10-1.0.jar thomas@memory:
+- /opt/spark-1.6.1-bin-hadoop2.6/bin/spark-submit --class SimpleApp --jars /opt/spark-1.6.1-bin-hadoop2.6/lib/spark-streaming-kafka-assembly_2.10-1.6.1.jar simple-project_2.10-1.0.jar
+
+-- simple.sbt -- 
+name :="Simple Project"
+version:= "1.0"
+scalaVersion :="2.10.3"
+libraryDependencies += "org.apache.spark" % "spark-core_2.10" % "1.6.1"
+libraryDependencies += "org.apache.spark" % "spark-streaming-kafka_2.10" % "1.6.1"
+// http://mvnrepository.com/artifact/org.apache.spark/spark-streaming_2.10
+libraryDependencies += "org.apache.spark" % "spark-streaming_2.10" % "1.6.1"
+// http://mvnrepository.com/artifact/org.apache.spark/spark-sql_2.10
+libraryDependencies += "org.apache.spark" % "spark-sql_2.10" % "1.6.1"
