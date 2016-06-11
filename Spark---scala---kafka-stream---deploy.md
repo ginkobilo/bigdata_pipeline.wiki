@@ -1,5 +1,5 @@
 - mkdir SimpleSparkProject
-- Create a .sbt file in SimpleSparkProject/simple.sbt
+- Create a .sbt file in SimpleSparkProject/build.sbt
 - Create a file SimpleSparkProject/src/main/scala/SimpleApp.scala  (mkdir -p /src/main/scala/)
 - Then go to SimpleSparkProject directory.
 - sbt package
@@ -11,7 +11,7 @@
 name :="Simple Project"
 version:= "1.0"
 scalaVersion :="2.10.3"
-libraryDependencies += "org.apache.spark" % "spark-core_2.10" % "1.6.1"
+libraryDependencies += "org.apache.spark" % "spark-core_2.10" % "1.6.1" % 
 libraryDependencies += "org.apache.spark" % "spark-streaming-kafka_2.10" % "1.6.1"
 // http://mvnrepository.com/artifact/org.apache.spark/spark-streaming_2.10
 libraryDependencies += "org.apache.spark" % "spark-streaming_2.10" % "1.6.1"
@@ -19,8 +19,8 @@ libraryDependencies += "org.apache.spark" % "spark-streaming_2.10" % "1.6.1"
 libraryDependencies += "org.apache.spark" % "spark-sql_2.10" % "1.6.1"
 
 -- 
-a ajouter dans plugins.sbt: 
-addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")
+a ajouter dans /project/tplugins.sbt: 
+addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")  and OR addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "4.0.0")
 
 --
 in terminal sbt package or sbt assembly ( fat jar) 
@@ -28,3 +28,4 @@ in terminal sbt package or sbt assembly ( fat jar)
 in intellij ide possible to run the class
 --
 https://github.com/davidB/scala-archetype-simple : generer modele de structure pour maven pour scala intellij
+https://github.com/typesafehub/sbteclipse
