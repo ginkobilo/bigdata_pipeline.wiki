@@ -26,3 +26,5 @@ addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")
 in terminal sbt package or sbt assembly ( fat jar) 
 -- 
 in intellij ide possible to run the class
+--
+https://github.com/davidB/scala-archetype-simple : generer modele de structure pour maven pour scala intellij
