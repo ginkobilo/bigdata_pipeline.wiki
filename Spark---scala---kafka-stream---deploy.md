@@ -1,6 +1,6 @@
 - mkdir SimpleSparkProject
 - Create a .sbt file in SimpleSparkProject/simple.sbt
-- Create a file SimpleSparkProject/src/main/scala/SimpleApp.scala
+- Create a file SimpleSparkProject/src/main/scala/SimpleApp.scala  (mkdir -p /src/main/scala/)
 - Then go to SimpleSparkProject directory.
 - sbt package
 -  sbt run OR
