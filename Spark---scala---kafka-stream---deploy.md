@@ -19,7 +19,7 @@ libraryDependencies += "org.apache.spark" % "spark-streaming_2.10" % "1.6.1"
 libraryDependencies += "org.apache.spark" % "spark-sql_2.10" % "1.6.1"
 
 -- 
-a ajouter dans /project/tplugins.sbt: 
+a ajouter dans /project/plugins.sbt: 
 addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")  and OR addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "4.0.0")
 
 --
@@ -29,3 +29,4 @@ in intellij ide possible to run the class
 --
 https://github.com/davidB/scala-archetype-simple : generer modele de structure pour maven pour scala intellij
 https://github.com/typesafehub/sbteclipse
+https://github.com/mbonaci/spark-archetype-scala pour generer modele pour maven pour scala eclipse
