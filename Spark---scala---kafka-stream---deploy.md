@@ -3,10 +3,10 @@
 - Create a file SimpleSparkProject/src/main/scala/SimpleApp.scala  (mkdir -p /src/main/scala/)
 - Then go to SimpleSparkProject directory.
 - sbt package
--  sbt run OR
+- sbt run OR
 - scp /Users/bentano/Static/tool_bidata_opt/workspace/SimpleSparkProject/target/scala-2.10/simple-project_2.10-1.0.jar thomas@memory:
 - /opt/spark-1.6.1-bin-hadoop2.6/bin/spark-submit --class SimpleApp --jars /opt/spark-1.6.1-bin-hadoop2.6/lib/spark-streaming-kafka-assembly_2.10-1.6.1.jar simple-project_2.10-1.0.jar
---
+
 -- simple.sbt -- 
 name :="Simple Project"
 version:= "1.0"
@@ -23,5 +23,6 @@ a ajouter dans plugins.sbt:
 addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")
 
 --
-
 in terminal sbt package or sbt assembly ( fat jar) 
+-- 
+in intellij ide possible to run the class
