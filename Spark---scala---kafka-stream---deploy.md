@@ -21,3 +21,7 @@ libraryDependencies += "org.apache.spark" % "spark-sql_2.10" % "1.6.1"
 -- 
 a ajouter dans plugins.sbt: 
 addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")
+
+--
+
+in terminal sbt package or sbt assembly ( fat jar) 
