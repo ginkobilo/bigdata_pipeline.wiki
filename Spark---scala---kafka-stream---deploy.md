@@ -6,7 +6,7 @@
 -  sbt run OR
 - scp /Users/bentano/Static/tool_bidata_opt/workspace/SimpleSparkProject/target/scala-2.10/simple-project_2.10-1.0.jar thomas@memory:
 - /opt/spark-1.6.1-bin-hadoop2.6/bin/spark-submit --class SimpleApp --jars /opt/spark-1.6.1-bin-hadoop2.6/lib/spark-streaming-kafka-assembly_2.10-1.6.1.jar simple-project_2.10-1.0.jar
-
+--
 -- simple.sbt -- 
 name :="Simple Project"
 version:= "1.0"
@@ -17,3 +17,7 @@ libraryDependencies += "org.apache.spark" % "spark-streaming-kafka_2.10" % "1.6.
 libraryDependencies += "org.apache.spark" % "spark-streaming_2.10" % "1.6.1"
 // http://mvnrepository.com/artifact/org.apache.spark/spark-sql_2.10
 libraryDependencies += "org.apache.spark" % "spark-sql_2.10" % "1.6.1"
+
+-- 
+a ajouter dans plugins.sbt: 
+addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "0.14.3")
