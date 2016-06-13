@@ -11,7 +11,7 @@
 - https://flink.apache.org/ : Apache Flink is an open source platform for distributed stream and batch data processing.
 - http://siren.solutions/kibi/download/ - https://github.com/sirensolutions/kibi - Highly configurable platform for fast, beautiful data intelligence - trajectories
 - https://beam.incubator.apache.org/ - The Beam Pipeline Runners translate the data processing pipeline you define with your Beam program into the API compatible with the distributed processing back-end of your choice. 
-
+- https://www.elastic.co/products/kibana - Kibana | Explore & Visualize Your Data
 # research
 - https://github.com/ResearchStack - health survey by google
 - https://www.apple.com/researchkit/
